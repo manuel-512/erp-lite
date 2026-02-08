@@ -1,0 +1,255 @@
+Date : 2026-02-08 01:49:24
+Directory : d:\biancheng\caiwu-erp\erp-lite-backend
+Total : 132 files,  5327 codes, 311 comments, 592 blanks, all 6230 lines
+
+Languages
++-----------------+------------+------------+------------+------------+------------+
+| language        | files      | code       | comment    | blank      | total      |
++-----------------+------------+------------+------------+------------+------------+
+| Java            |        116 |      2,704 |         53 |        427 |      3,184 |
+| Log             |          4 |      1,532 |          0 |          0 |      1,532 |
+| MS SQL          |          8 |        840 |        244 |        142 |      1,226 |
+| YAML            |          2 |        132 |         14 |         10 |        156 |
+| XML             |          1 |        116 |          0 |         12 |        128 |
+| Java Properties |          1 |          3 |          0 |          1 |          4 |
++-----------------+------------+------------+------------+------------+------------+
+
+Directories
++--------------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                                                       | files      | code       | comment    | blank      | total      |
++--------------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                                                          |        132 |      5,327 |        311 |        592 |      6,230 |
+| . (Files)                                                                                                                                  |          5 |      1,648 |          0 |         12 |      1,660 |
+| src                                                                                                                                        |         63 |      1,805 |        182 |        484 |      2,471 |
+| src\main                                                                                                                                   |         63 |      1,805 |        182 |        484 |      2,471 |
+| src\main\java                                                                                                                              |         58 |      1,319 |         53 |        408 |      1,780 |
+| src\main\java\com                                                                                                                          |         58 |      1,319 |         53 |        408 |      1,780 |
+| src\main\java\com\example                                                                                                                  |         58 |      1,319 |         53 |        408 |      1,780 |
+| src\main\java\com\example\erplite                                                                                                          |         58 |      1,319 |         53 |        408 |      1,780 |
+| src\main\java\com\example\erplite (Files)                                                                                                  |          1 |         11 |          0 |          4 |         15 |
+| src\main\java\com\example\erplite\common                                                                                                   |          7 |        165 |         21 |         47 |        233 |
+| src\main\java\com\example\erplite\common\config                                                                                            |          3 |         73 |         12 |         18 |        103 |
+| src\main\java\com\example\erplite\common\entity                                                                                            |          1 |         16 |          0 |          7 |         23 |
+| src\main\java\com\example\erplite\common\exception                                                                                         |          1 |         32 |          9 |          9 |         50 |
+| src\main\java\com\example\erplite\common\handler                                                                                           |          1 |         17 |          0 |          6 |         23 |
+| src\main\java\com\example\erplite\common\result                                                                                            |          1 |         27 |          0 |          7 |         34 |
+| src\main\java\com\example\erplite\modules                                                                                                  |         44 |        869 |         20 |        293 |      1,182 |
+| src\main\java\com\example\erplite\modules\crm                                                                                              |          9 |        173 |          2 |         60 |        235 |
+| src\main\java\com\example\erplite\modules\crm\controller                                                                                   |          1 |         79 |          2 |         17 |         98 |
+| src\main\java\com\example\erplite\modules\crm\entity                                                                                       |          2 |         56 |          0 |         25 |         81 |
+| src\main\java\com\example\erplite\modules\crm\mapper                                                                                       |          2 |         10 |          0 |          6 |         16 |
+| src\main\java\com\example\erplite\modules\crm\service                                                                                      |          4 |         28 |          0 |         12 |         40 |
+| src\main\java\com\example\erplite\modules\crm\service (Files)                                                                              |          2 |         10 |          0 |          6 |         16 |
+| src\main\java\com\example\erplite\modules\crm\service\impl                                                                                 |          2 |         18 |          0 |          6 |         24 |
+| src\main\java\com\example\erplite\modules\finance                                                                                          |          9 |        200 |          4 |         63 |        267 |
+| src\main\java\com\example\erplite\modules\finance\controller                                                                               |          1 |         75 |          1 |         15 |         91 |
+| src\main\java\com\example\erplite\modules\finance\entity                                                                                   |          2 |         54 |          0 |         25 |         79 |
+| src\main\java\com\example\erplite\modules\finance\mapper                                                                                   |          2 |         10 |          0 |          6 |         16 |
+| src\main\java\com\example\erplite\modules\finance\service                                                                                  |          4 |         61 |          3 |         17 |         81 |
+| src\main\java\com\example\erplite\modules\finance\service (Files)                                                                          |          2 |         11 |          0 |          6 |         17 |
+| src\main\java\com\example\erplite\modules\finance\service\impl                                                                             |          2 |         50 |          3 |         11 |         64 |
+| src\main\java\com\example\erplite\modules\hp                                                                                               |         10 |        239 |         10 |         73 |        322 |
+| src\main\java\com\example\erplite\modules\hp\controller                                                                                    |          2 |        110 |          8 |         25 |        143 |
+| src\main\java\com\example\erplite\modules\hp\entity                                                                                        |          2 |         54 |          0 |         24 |         78 |
+| src\main\java\com\example\erplite\modules\hp\mapper                                                                                        |          2 |         10 |          0 |          6 |         16 |
+| src\main\java\com\example\erplite\modules\hp\service                                                                                       |          4 |         65 |          2 |         18 |         85 |
+| src\main\java\com\example\erplite\modules\hp\service (Files)                                                                               |          2 |         12 |          0 |          7 |         19 |
+| src\main\java\com\example\erplite\modules\hp\service\impl                                                                                  |          2 |         53 |          2 |         11 |         66 |
+| src\main\java\com\example\erplite\modules\system                                                                                           |         16 |        257 |          4 |         97 |        358 |
+| src\main\java\com\example\erplite\modules\system\controller                                                                                |          2 |         97 |          4 |         22 |        123 |
+| src\main\java\com\example\erplite\modules\system\dto                                                                                       |          2 |         22 |          0 |          7 |         29 |
+| src\main\java\com\example\erplite\modules\system\entity                                                                                    |          5 |         93 |          0 |         46 |        139 |
+| src\main\java\com\example\erplite\modules\system\mapper                                                                                    |          5 |         25 |          0 |         15 |         40 |
+| src\main\java\com\example\erplite\modules\system\service                                                                                   |          2 |         20 |          0 |          7 |         27 |
+| src\main\java\com\example\erplite\modules\system\service (Files)                                                                           |          1 |          6 |          0 |          3 |          9 |
+| src\main\java\com\example\erplite\modules\system\service\impl                                                                              |          1 |         14 |          0 |          4 |         18 |
+| src\main\java\com\example\erplite\security                                                                                                 |          6 |        274 |         12 |         64 |        350 |
+| src\main\resources                                                                                                                         |          5 |        486 |        129 |         76 |        691 |
+| src\main\resources (Files)                                                                                                                 |          4 |        362 |        100 |         54 |        516 |
+| src\main\resources\db                                                                                                                      |          1 |        124 |         29 |         22 |        175 |
+| target                                                                                                                                     |         64 |      1,874 |        129 |         96 |      2,099 |
+| target\classes                                                                                                                             |         63 |      1,871 |        129 |         95 |      2,095 |
+| target\classes (Files)                                                                                                                     |          4 |        362 |        100 |         54 |        516 |
+| target\classes\com                                                                                                                         |         58 |      1,385 |          0 |         19 |      1,404 |
+| target\classes\com\example                                                                                                                 |         58 |      1,385 |          0 |         19 |      1,404 |
+| target\classes\com\example\erplite                                                                                                         |         58 |      1,385 |          0 |         19 |      1,404 |
+| target\classes\com\example\erplite (Files)                                                                                                 |          1 |          8 |          0 |          0 |          8 |
+| target\classes\com\example\erplite\common                                                                                                  |          7 |        154 |          0 |          0 |        154 |
+| target\classes\com\example\erplite\common\config                                                                                           |          3 |         57 |          0 |          0 |         57 |
+| target\classes\com\example\erplite\common\entity                                                                                           |          1 |         31 |          0 |          0 |         31 |
+| target\classes\com\example\erplite\common\exception                                                                                        |          1 |         17 |          0 |          0 |         17 |
+| target\classes\com\example\erplite\common\handler                                                                                          |          1 |         17 |          0 |          0 |         17 |
+| target\classes\com\example\erplite\common\result                                                                                           |          1 |         32 |          0 |          0 |         32 |
+| target\classes\com\example\erplite\modules                                                                                                 |         44 |      1,029 |          0 |         19 |      1,048 |
+| target\classes\com\example\erplite\modules\crm                                                                                             |          9 |        211 |          0 |          5 |        216 |
+| target\classes\com\example\erplite\modules\crm\controller                                                                                  |          1 |         59 |          0 |          1 |         60 |
+| target\classes\com\example\erplite\modules\crm\entity                                                                                      |          2 |        132 |          0 |          0 |        132 |
+| target\classes\com\example\erplite\modules\crm\mapper                                                                                      |          2 |          4 |          0 |          2 |          6 |
+| target\classes\com\example\erplite\modules\crm\service                                                                                     |          4 |         16 |          0 |          2 |         18 |
+| target\classes\com\example\erplite\modules\crm\service (Files)                                                                             |          2 |          4 |          0 |          2 |          6 |
+| target\classes\com\example\erplite\modules\crm\service\impl                                                                                |          2 |         12 |          0 |          0 |         12 |
+| target\classes\com\example\erplite\modules\finance                                                                                         |          9 |        197 |          0 |          5 |        202 |
+| target\classes\com\example\erplite\modules\finance\controller                                                                              |          1 |         58 |          0 |          2 |         60 |
+| target\classes\com\example\erplite\modules\finance\entity                                                                                  |          2 |        104 |          0 |          0 |        104 |
+| target\classes\com\example\erplite\modules\finance\mapper                                                                                  |          2 |          4 |          0 |          2 |          6 |
+| target\classes\com\example\erplite\modules\finance\service                                                                                 |          4 |         31 |          0 |          1 |         32 |
+| target\classes\com\example\erplite\modules\finance\service (Files)                                                                         |          2 |          7 |          0 |          1 |          8 |
+| target\classes\com\example\erplite\modules\finance\service\impl                                                                            |          2 |         24 |          0 |          0 |         24 |
+| target\classes\com\example\erplite\modules\hp                                                                                              |         10 |        276 |          0 |          4 |        280 |
+| target\classes\com\example\erplite\modules\hp\controller                                                                                   |          2 |         98 |          0 |          1 |         99 |
+| target\classes\com\example\erplite\modules\hp\entity                                                                                       |          2 |        116 |          0 |          0 |        116 |
+| target\classes\com\example\erplite\modules\hp\mapper                                                                                       |          2 |          4 |          0 |          2 |          6 |
+| target\classes\com\example\erplite\modules\hp\service                                                                                      |          4 |         58 |          0 |          1 |         59 |
+| target\classes\com\example\erplite\modules\hp\service (Files)                                                                              |          2 |          7 |          0 |          1 |          8 |
+| target\classes\com\example\erplite\modules\hp\service\impl                                                                                 |          2 |         51 |          0 |          0 |         51 |
+| target\classes\com\example\erplite\modules\system                                                                                          |         16 |        345 |          0 |          5 |        350 |
+| target\classes\com\example\erplite\modules\system\controller                                                                               |          2 |         43 |          0 |          0 |         43 |
+| target\classes\com\example\erplite\modules\system\dto                                                                                      |          2 |         50 |          0 |          0 |         50 |
+| target\classes\com\example\erplite\modules\system\entity                                                                                   |          5 |        209 |          0 |          0 |        209 |
+| target\classes\com\example\erplite\modules\system\mapper                                                                                   |          5 |         10 |          0 |          5 |         15 |
+| target\classes\com\example\erplite\modules\system\service                                                                                  |          2 |         33 |          0 |          0 |         33 |
+| target\classes\com\example\erplite\modules\system\service (Files)                                                                          |          1 |          5 |          0 |          0 |          5 |
+| target\classes\com\example\erplite\modules\system\service\impl                                                                             |          1 |         28 |          0 |          0 |         28 |
+| target\classes\com\example\erplite\security                                                                                                |          6 |        194 |          0 |          0 |        194 |
+| target\classes\db                                                                                                                          |          1 |        124 |         29 |         22 |        175 |
+| target\maven-archiver                                                                                                                      |          1 |          3 |          0 |          1 |          4 |
++--------------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++--------------------------------------------------------------------------------------------------------------------------------------------+-----------------+------------+------------+------------+------------+
+| filename                                                                                                                                   | language        | code       | comment    | blank      | total      |
++--------------------------------------------------------------------------------------------------------------------------------------------+-----------------+------------+------------+------------+------------+
+| d:\biancheng\caiwu-erp\erp-lite-backend\debug.log                                                                                          | Log             |        839 |          0 |          0 |        839 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\debug_v2.log                                                                                       | Log             |        575 |          0 |          0 |        575 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\error.log                                                                                          | Log             |         15 |          0 |          0 |         15 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\hash_output.log                                                                                    | Log             |        103 |          0 |          0 |        103 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\pom.xml                                                                                            | XML             |        116 |          0 |         12 |        128 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\ErpLiteApplication.java                                          | Java            |         11 |          0 |          4 |         15 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\config\MybatisPlusConfig.java                             | Java            |         17 |          2 |          4 |         23 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\config\RedisConfig.java                                   | Java            |         32 |          4 |          8 |         44 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\config\ThreadPoolConfig.java                              | Java            |         24 |          6 |          6 |         36 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\entity\BaseEntity.java                                    | Java            |         16 |          0 |          7 |         23 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\exception\GlobalExceptionHandler.java                     | Java            |         32 |          9 |          9 |         50 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\handler\MyMetaObjectHandler.java                          | Java            |         17 |          0 |          6 |         23 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\result\Result.java                                        | Java            |         27 |          0 |          7 |         34 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\crm\controller\CustomerController.java                   | Java            |         79 |          2 |         17 |         98 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\crm\entity\Customer.java                                 | Java            |         31 |          0 |         13 |         44 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\crm\entity\FollowUp.java                                 | Java            |         25 |          0 |         12 |         37 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\crm\mapper\CustomerMapper.java                           | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\crm\mapper\FollowUpMapper.java                           | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\crm\service\CustomerService.java                         | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\crm\service\FollowUpService.java                         | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\crm\service\impl\CustomerServiceImpl.java                | Java            |          9 |          0 |          3 |         12 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\crm\service\impl\FollowUpServiceImpl.java                | Java            |          9 |          0 |          3 |         12 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\finance\controller\ReimbursementController.java          | Java            |         75 |          1 |         15 |         91 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\finance\entity\Reimbursement.java                        | Java            |         33 |          0 |         15 |         48 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\finance\entity\ReimbursementItem.java                    | Java            |         21 |          0 |         10 |         31 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\finance\mapper\ReimbursementItemMapper.java              | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\finance\mapper\ReimbursementMapper.java                  | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\finance\service\ReimbursementItemService.java            | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\finance\service\ReimbursementService.java                | Java            |          6 |          0 |          3 |          9 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\finance\service\impl\ReimbursementItemServiceImpl.java   | Java            |         10 |          0 |          3 |         13 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\finance\service\impl\ReimbursementServiceImpl.java       | Java            |         40 |          3 |          8 |         51 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\hp\controller\AttendanceController.java                  | Java            |         48 |          6 |         12 |         66 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\hp\controller\LeaveController.java                       | Java            |         62 |          2 |         13 |         77 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\hp\entity\AttendanceRecord.java                          | Java            |         25 |          0 |         11 |         36 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\hp\entity\LeaveApplication.java                          | Java            |         29 |          0 |         13 |         42 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\hp\mapper\AttendanceRecordMapper.java                    | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\hp\mapper\LeaveApplicationMapper.java                    | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\hp\service\AttendanceService.java                        | Java            |          7 |          0 |          4 |         11 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\hp\service\LeaveService.java                             | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\hp\service\impl\AttendanceServiceImpl.java               | Java            |         44 |          2 |          8 |         54 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\hp\service\impl\LeaveServiceImpl.java                    | Java            |          9 |          0 |          3 |         12 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\controller\AuthController.java                    | Java            |         43 |          3 |         13 |         59 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\controller\SysUserController.java                 | Java            |         54 |          1 |          9 |         64 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\dto\JwtResponse.java                              | Java            |         15 |          0 |          4 |         19 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\dto\LoginDto.java                                 | Java            |          7 |          0 |          3 |         10 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\entity\SysMenu.java                               | Java            |         22 |          0 |         12 |         34 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\entity\SysRole.java                               | Java            |         16 |          0 |          8 |         24 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\entity\SysRoleMenu.java                           | Java            |         13 |          0 |          6 |         19 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\entity\SysUser.java                               | Java            |         29 |          0 |         14 |         43 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\entity\SysUserRole.java                           | Java            |         13 |          0 |          6 |         19 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\mapper\SysMenuMapper.java                         | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\mapper\SysRoleMapper.java                         | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\mapper\SysRoleMenuMapper.java                     | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\mapper\SysUserMapper.java                         | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\mapper\SysUserRoleMapper.java                     | Java            |          5 |          0 |          3 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\service\SysUserService.java                       | Java            |          6 |          0 |          3 |          9 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\service\impl\SysUserServiceImpl.java              | Java            |         14 |          0 |          4 |         18 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\security\JwtAuthenticationEntryPoint.java                        | Java            |         24 |          1 |          3 |         28 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\security\JwtAuthenticationFilter.java                            | Java            |         48 |          2 |         15 |         65 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\security\JwtUtils.java                                           | Java            |         74 |          4 |         15 |         93 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\security\RestAccessDeniedHandler.java                            | Java            |         24 |          1 |          3 |         28 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\security\SecurityConfig.java                                     | Java            |         81 |          3 |         21 |        105 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\security\UserDetailsServiceImpl.java                             | Java            |         23 |          1 |          7 |         31 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\resources\application.yml                                                                 | YAML            |         66 |          7 |          5 |         78 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\resources\data.sql                                                                        | MS SQL          |          8 |          4 |          3 |         15 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\resources\db\init.sql                                                                     | MS SQL          |        124 |         29 |         22 |        175 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\resources\erp_lite.sql                                                                    | MS SQL          |        170 |         66 |         28 |        264 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\src\main\resources\schema.sql                                                                      | MS SQL          |        118 |         23 |         18 |        159 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\application.yml                                                                     | YAML            |         66 |          7 |          5 |         78 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\ErpLiteApplication.class                                        | Java            |          8 |          0 |          0 |          8 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\config\MybatisPlusConfig.class                           | Java            |         11 |          0 |          0 |         11 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\config\RedisConfig.class                                 | Java            |         23 |          0 |          0 |         23 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\config\ThreadPoolConfig.class                            | Java            |         23 |          0 |          0 |         23 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\entity\BaseEntity.class                                  | Java            |         31 |          0 |          0 |         31 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\exception\GlobalExceptionHandler.class                   | Java            |         17 |          0 |          0 |         17 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\handler\MyMetaObjectHandler.class                        | Java            |         17 |          0 |          0 |         17 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\result\Result.class                                      | Java            |         32 |          0 |          0 |         32 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\crm\controller\CustomerController.class                 | Java            |         59 |          0 |          1 |         60 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\crm\entity\Customer.class                               | Java            |         76 |          0 |          0 |         76 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\crm\entity\FollowUp.class                               | Java            |         56 |          0 |          0 |         56 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\crm\mapper\CustomerMapper.class                         | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\crm\mapper\FollowUpMapper.class                         | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\crm\service\CustomerService.class                       | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\crm\service\FollowUpService.class                       | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\crm\service\impl\CustomerServiceImpl.class              | Java            |          6 |          0 |          0 |          6 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\crm\service\impl\FollowUpServiceImpl.class              | Java            |          6 |          0 |          0 |          6 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\finance\controller\ReimbursementController.class        | Java            |         58 |          0 |          2 |         60 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\finance\entity\Reimbursement.class                      | Java            |         69 |          0 |          0 |         69 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\finance\entity\ReimbursementItem.class                  | Java            |         35 |          0 |          0 |         35 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\finance\mapper\ReimbursementItemMapper.class            | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\finance\mapper\ReimbursementMapper.class                | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\finance\service\ReimbursementItemService.class          | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\finance\service\ReimbursementService.class              | Java            |          5 |          0 |          0 |          5 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\finance\service\impl\ReimbursementItemServiceImpl.class | Java            |          6 |          0 |          0 |          6 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\finance\service\impl\ReimbursementServiceImpl.class     | Java            |         18 |          0 |          0 |         18 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\hp\controller\AttendanceController.class                | Java            |         42 |          0 |          0 |         42 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\hp\controller\LeaveController.class                     | Java            |         56 |          0 |          1 |         57 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\hp\entity\AttendanceRecord.class                        | Java            |         58 |          0 |          0 |         58 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\hp\entity\LeaveApplication.class                        | Java            |         58 |          0 |          0 |         58 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\hp\mapper\AttendanceRecordMapper.class                  | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\hp\mapper\LeaveApplicationMapper.class                  | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\hp\service\AttendanceService.class                      | Java            |          5 |          0 |          0 |          5 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\hp\service\LeaveService.class                           | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\hp\service\impl\AttendanceServiceImpl.class             | Java            |         45 |          0 |          0 |         45 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\hp\service\impl\LeaveServiceImpl.class                  | Java            |          6 |          0 |          0 |          6 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\controller\AuthController.class                  | Java            |         21 |          0 |          0 |         21 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\controller\SysUserController.class               | Java            |         22 |          0 |          0 |         22 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\dto\JwtResponse.class                            | Java            |         31 |          0 |          0 |         31 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\dto\LoginDto.class                               | Java            |         19 |          0 |          0 |         19 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\entity\SysMenu.class                             | Java            |         68 |          0 |          0 |         68 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\entity\SysRole.class                             | Java            |         36 |          0 |          0 |         36 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\entity\SysRoleMenu.class                         | Java            |         21 |          0 |          0 |         21 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\entity\SysUser.class                             | Java            |         63 |          0 |          0 |         63 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\entity\SysUserRole.class                         | Java            |         21 |          0 |          0 |         21 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\mapper\SysMenuMapper.class                       | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\mapper\SysRoleMapper.class                       | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\mapper\SysRoleMenuMapper.class                   | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\mapper\SysUserMapper.class                       | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\mapper\SysUserRoleMapper.class                   | Java            |          2 |          0 |          1 |          3 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\service\SysUserService.class                     | Java            |          5 |          0 |          0 |          5 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\service\impl\SysUserServiceImpl.class            | Java            |         28 |          0 |          0 |         28 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\security\JwtAuthenticationEntryPoint.class                      | Java            |         15 |          0 |          0 |         15 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\security\JwtAuthenticationFilter.class                          | Java            |         32 |          0 |          0 |         32 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\security\JwtUtils.class                                         | Java            |         37 |          0 |          0 |         37 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\security\RestAccessDeniedHandler.class                          | Java            |         14 |          0 |          0 |         14 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\security\SecurityConfig.class                                   | Java            |         81 |          0 |          0 |         81 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\security\UserDetailsServiceImpl.class                           | Java            |         15 |          0 |          0 |         15 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\data.sql                                                                            | MS SQL          |          8 |          4 |          3 |         15 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\db\init.sql                                                                         | MS SQL          |        124 |         29 |         22 |        175 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\erp_lite.sql                                                                        | MS SQL          |        170 |         66 |         28 |        264 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\schema.sql                                                                          | MS SQL          |        118 |         23 |         18 |        159 |
+| d:\biancheng\caiwu-erp\erp-lite-backend\target\maven-archiver\pom.properties                                                               | Java Properties |          3 |          0 |          1 |          4 |
+| Total                                                                                                                                      |                 |      5,327 |        311 |        592 |      6,230 |
++--------------------------------------------------------------------------------------------------------------------------------------------+-----------------+------------+------------+------------+------------+

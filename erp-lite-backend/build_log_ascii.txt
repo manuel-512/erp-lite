@@ -1,0 +1,34 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.example:erp-lite-backend >--------------------
+[INFO] Building erp-lite-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ erp-lite-backend ---
+[INFO] Deleting D:\biancheng\caiwu-erp\erp-lite-backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ erp-lite-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 8 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ erp-lite-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 70 source files with javac [debug release 17] to target\classes
+[INFO] ?????????????????????????
+  ??????????? javac ??????????
+  ???????????????? (-processor)?
+  ???????? (--processor-path, --processor-module-path)?
+  ?????????? (-proc:only, -proc:full)?
+  ??? -Xlint:-options ??????
+  ??? -proc:none ???????
+[WARNING] /D:/biancheng/caiwu-erp/erp-lite-backend/src/main/java/com/example/erplite/modules/system/converter/SysUserConverter.java:[17,13] Unmapped target properties: "createTime, updateTime, deleted".
+[WARNING] /D:/biancheng/caiwu-erp/erp-lite-backend/src/main/java/com/example/erplite/common/config/RedisConfig.java:[27,36] org.springframework.data.redis.serializer.Jackson2JsonRedisSerializer ?? setObjectMapper(com.fasterxml.jackson.databind.ObjectMapper) ???, ???????
+[INFO] /D:/biancheng/caiwu-erp/erp-lite-backend/src/main/java/com/example/erplite/security/SecurityConfig.java: D:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\security\SecurityConfig.java?????????? API?
+[INFO] /D:/biancheng/caiwu-erp/erp-lite-backend/src/main/java/com/example/erplite/security/SecurityConfig.java: ??????, ??? -Xlint:deprecation ?????
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.026 s
+[INFO] Finished at: 2026-02-08T21:03:49+08:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,77 @@
+server:
+  port: 9463
+
+spring:
+  application:
+    name: erp-lite-backend
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/erp_lite?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: erp_lite
+    password: ${DB_PASSWORD:woainqymm615438}
+    type: com.zaxxer.hikari.HikariDataSource
+    hikari:
+      minimum-idle: 5
+      maximum-pool-size: 20
+      idle-timeout: 30000
+      pool-name: ErpHikariCP
+      max-lifetime: 1800000
+      connection-timeout: 30000
+      # Keepalive time for preventing firewall cutoffs
+      keepalive-time: 30000
+      # Validation timeout
+      validation-timeout: 5000
+  # Redis Configuration
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+      database: 0
+      timeout: 3000ms
+      lettuce:
+        pool:
+          max-active: 8
+          max-wait: -1ms
+          max-idle: 8
+          min-idle: 0
+
+erp:
+  jwt:
+    # Secret Key (Must be >= 32 chars)
+    secret: ${JWT_SECRET:ErpLiteSecureKeyForProductionUseMustBeVeryLongAndComplex2024}
+    # Expiration: 30 minutes (1800000 ms) for inactivity timeout
+    expiration: 1800000
+  cors:
+    # Allow specific origins. Use comma to separate.
+    # Default includes localhost for dev and the production IP provided.
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://49.232.229.168,http://49.232.229.168:2000}
+  sql:
+    init:
+      mode: never
+      schema-locations: classpath:schema.sql
+      data-locations: classpath:data.sql
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+
+mybatis-plus:
+  mapper-locations: classpath:mapper/**/*.xml
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+knife4j:
+  enable: true
+  openapi:
+    title: ERP Lite API System
+    description: ERP Lite API Documentation
+    version: 1.0
+    group:
+      default:
+        group-name: Default
+        api-rule: package
+        api-rule-resources:
+          - com.example.erplite.modules
