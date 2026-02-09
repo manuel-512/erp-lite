@@ -8,12 +8,14 @@ com\example\erplite\modules\finance\controller\ReimbursementController.class
 com\example\erplite\modules\system\dto\LoginDto.class
 com\example\erplite\security\JwtAuthenticationFilter.class
 com\example\erplite\modules\crm\service\FollowUpService.class
+com\example\erplite\modules\system\dto\ResetPasswordDto.class
 com\example\erplite\modules\system\mapper\SysRoleMapper.class
 com\example\erplite\modules\crm\mapper\FollowUpMapper.class
 com\example\erplite\modules\finance\entity\Reimbursement.class
 com\example\erplite\modules\hp\mapper\LeaveApplicationMapper.class
 com\example\erplite\modules\system\converter\SysUserConverter.class
 com\example\erplite\modules\hp\service\impl\AttendanceServiceImpl.class
+com\example\erplite\modules\system\dto\RegisterDto.class
 com\example\erplite\modules\system\service\SysOperLogService.class
 com\example\erplite\common\result\Result.class
 com\example\erplite\common\config\ThreadPoolConfig.class

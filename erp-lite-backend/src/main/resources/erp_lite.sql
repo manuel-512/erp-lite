@@ -23,19 +23,19 @@ SET FOREIGN_KEY_CHECKS = 0;
 DROP TABLE IF EXISTS `crm_customer`;
 CREATE TABLE `crm_customer`  (
   `id` bigint NOT NULL AUTO_INCREMENT,
-  `name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '客户名称',
+  `name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT '客户名称',
   `level` tinyint NULL DEFAULT 0 COMMENT '客户等级 (0:潜在, 1:普通, 2:VIP, 3:重点)',
-  `contact_person` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '联系人',
-  `phone` varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '联系电话',
-  `email` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '邮箱',
-  `address` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '地址',
+  `contact_person` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '联系人',
+  `phone` varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '联系电话',
+  `email` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '邮箱',
+  `address` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '地址',
   `owner_id` bigint NULL DEFAULT NULL COMMENT '负责人(销售)ID',
   `create_time` datetime NULL DEFAULT CURRENT_TIMESTAMP,
   `update_time` datetime NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   `deleted` tinyint NULL DEFAULT 0,
   PRIMARY KEY (`id`) USING BTREE,
   INDEX `idx_owner_id`(`owner_id` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '客户信息表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '客户信息表' ROW_FORMAT = Dynamic;
 
 -- ----------------------------
 -- Records of crm_customer
@@ -51,14 +51,14 @@ CREATE TABLE `crm_follow_up`  (
   `id` bigint NOT NULL AUTO_INCREMENT,
   `customer_id` bigint NOT NULL COMMENT '关联客户ID',
   `user_id` bigint NOT NULL COMMENT '记录人ID',
-  `content` text CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '跟进内容',
+  `content` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT '跟进内容',
   `contact_time` datetime NOT NULL COMMENT '跟进时间',
   `next_contact_time` datetime NULL DEFAULT NULL COMMENT '下次联系时间',
   `method` tinyint NULL DEFAULT 0 COMMENT '方式 (0:电话, 1:拜访, 2:邮件, 3:微信)',
   `create_time` datetime NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`) USING BTREE,
   INDEX `idx_customer_id`(`customer_id` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 2 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '客户跟进记录表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 2 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '客户跟进记录表' ROW_FORMAT = Dynamic;
 
 -- ----------------------------
 -- Records of crm_follow_up
@@ -72,16 +72,16 @@ DROP TABLE IF EXISTS `fin_reimbursement`;
 CREATE TABLE `fin_reimbursement`  (
   `id` bigint NOT NULL AUTO_INCREMENT,
   `user_id` bigint NOT NULL COMMENT '申请人ID',
-  `title` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '报销事由',
+  `title` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT '报销事由',
   `total_amount` decimal(10, 2) NOT NULL DEFAULT 0.00 COMMENT '总金额',
-  `attachment_urls` text CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL COMMENT '附件URL列表(JSON数组)',
+  `attachment_urls` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL COMMENT '附件URL列表(JSON数组)',
   `status` tinyint NULL DEFAULT 0 COMMENT '状态 (0:待审批, 1:已通过, 2:已驳回, 3:已打款)',
-  `remark` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '备注',
+  `remark` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '备注',
   `create_time` datetime NULL DEFAULT CURRENT_TIMESTAMP,
   `update_time` datetime NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   `deleted` tinyint NULL DEFAULT 0,
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 4 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '报销单表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 4 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '报销单表' ROW_FORMAT = Dynamic;
 
 -- ----------------------------
 -- Records of fin_reimbursement
@@ -99,11 +99,11 @@ CREATE TABLE `fin_reimbursement_item`  (
   `reimbursement_id` bigint NOT NULL COMMENT '关联报销单ID',
   `type` tinyint NOT NULL COMMENT '费用类型 (0:交通费, 1:餐饮费, 2:住宿费, 3:其他)',
   `amount` decimal(10, 2) NOT NULL COMMENT '金额',
-  `description` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '费用描述',
+  `description` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '费用描述',
   `invoice_date` date NULL DEFAULT NULL COMMENT '发票日期',
   PRIMARY KEY (`id`) USING BTREE,
   INDEX `idx_reimbursement_id`(`reimbursement_id` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 7 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '报销明细表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 7 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '报销明细表' ROW_FORMAT = Dynamic;
 
 -- ----------------------------
 -- Records of fin_reimbursement_item
@@ -131,7 +131,7 @@ CREATE TABLE `hr_attendance_record`  (
   `update_time` datetime NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`) USING BTREE,
   INDEX `idx_user_date`(`user_id` ASC, `date` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '考勤记录表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '考勤记录表' ROW_FORMAT = Dynamic;
 
 -- ----------------------------
 -- Records of hr_attendance_record
@@ -149,7 +149,7 @@ CREATE TABLE `hr_leave_application`  (
   `type` tinyint NOT NULL COMMENT '请假类型 (0:病假, 1:事假, 2:年假, 等)',
   `start_time` datetime NOT NULL COMMENT '开始时间',
   `end_time` datetime NOT NULL COMMENT '结束时间',
-  `reason` varchar(500) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '请假原因',
+  `reason` varchar(500) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '请假原因',
   `status` tinyint NULL DEFAULT 0 COMMENT '审批状态 (0:待审批, 1:已通过, 2:已驳回)',
   `approver_id` bigint NULL DEFAULT NULL COMMENT '审批人ID',
   `create_time` datetime NULL DEFAULT CURRENT_TIMESTAMP,
@@ -157,7 +157,7 @@ CREATE TABLE `hr_leave_application`  (
   `update_time` datetime NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`) USING BTREE,
   INDEX `idx_user_id`(`user_id` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '请假申请表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '请假申请表' ROW_FORMAT = Dynamic;
 
 -- ----------------------------
 -- Records of hr_leave_application
@@ -172,18 +172,50 @@ DROP TABLE IF EXISTS `sys_menu`;
 CREATE TABLE `sys_menu`  (
   `id` bigint NOT NULL AUTO_INCREMENT,
   `parent_id` bigint NULL DEFAULT 0 COMMENT '父菜单ID',
-  `menu_name` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '菜单名称',
-  `path` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '路由路径',
-  `component` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT 'Vue组件路径',
-  `perms` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '权限标识 (如: system:user:add)',
+  `menu_name` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT '菜单名称',
+  `path` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '路由路径',
+  `component` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT 'Vue组件路径',
+  `perms` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '权限标识 (如: system:user:add)',
   `type` tinyint NOT NULL COMMENT '类型 (0:目录, 1:菜单, 2:按钮)',
   `sort_order` int NULL DEFAULT 0 COMMENT '排序',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '菜单权限表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '菜单权限表' ROW_FORMAT = Dynamic;
 
 -- ----------------------------
 -- Records of sys_menu
 -- ----------------------------
+-- 系统管理 (目录)
+INSERT INTO `sys_menu` VALUES (1, 0, '系统管理', '/system', 'Layout', NULL, 0, 100);
+INSERT INTO `sys_menu` VALUES (2, 1, '用户管理', '/system/users', 'system/users/index', 'system:user:list', 1, 101);
+INSERT INTO `sys_menu` VALUES (3, 2, '新增用户', NULL, NULL, 'system:user:add', 2, 0);
+INSERT INTO `sys_menu` VALUES (4, 2, '编辑用户', NULL, NULL, 'system:user:edit', 2, 0);
+INSERT INTO `sys_menu` VALUES (5, 2, '删除用户', NULL, NULL, 'system:user:delete', 2, 0);
+INSERT INTO `sys_menu` VALUES (6, 1, '角色管理', '/system/roles', 'system/roles/index', 'system:role:list', 1, 102);
+INSERT INTO `sys_menu` VALUES (7, 6, '新增角色', NULL, NULL, 'system:role:add', 2, 0);
+INSERT INTO `sys_menu` VALUES (8, 6, '编辑角色', NULL, NULL, 'system:role:edit', 2, 0);
+INSERT INTO `sys_menu` VALUES (9, 6, '删除角色', NULL, NULL, 'system:role:delete', 2, 0);
+INSERT INTO `sys_menu` VALUES (10, 6, '分配权限', NULL, NULL, 'system:role:assign', 2, 0);
+
+-- CRM模块 (目录)
+INSERT INTO `sys_menu` VALUES (20, 0, '客户管理', '/crm', 'Layout', NULL, 0, 200);
+INSERT INTO `sys_menu` VALUES (21, 20, '客户列表', '/crm/customers', 'crm/customers/index', 'crm:customer:list', 1, 201);
+INSERT INTO `sys_menu` VALUES (22, 21, '新增客户', NULL, NULL, 'crm:customer:add', 2, 0);
+INSERT INTO `sys_menu` VALUES (23, 21, '编辑客户', NULL, NULL, 'crm:customer:edit', 2, 0);
+INSERT INTO `sys_menu` VALUES (24, 21, '删除客户', NULL, NULL, 'crm:customer:delete', 2, 0);
+
+-- HR模块 (目录)
+INSERT INTO `sys_menu` VALUES (30, 0, '人事管理', '/hr', 'Layout', NULL, 0, 300);
+INSERT INTO `sys_menu` VALUES (31, 30, '考勤管理', '/hr/attendance', 'hr/attendance/index', 'hr:attendance:list', 1, 301);
+INSERT INTO `sys_menu` VALUES (32, 31, '打卡', NULL, NULL, 'hr:attendance:clock', 2, 0);
+INSERT INTO `sys_menu` VALUES (33, 30, '请假管理', '/hr/leave', 'hr/leave/index', 'hr:leave:list', 1, 302);
+INSERT INTO `sys_menu` VALUES (34, 33, '新增请假', NULL, NULL, 'hr:leave:add', 2, 0);
+INSERT INTO `sys_menu` VALUES (35, 33, '审批请假', NULL, NULL, 'hr:leave:approve', 2, 0);
+
+-- 财务模块 (目录)
+INSERT INTO `sys_menu` VALUES (40, 0, '财务管理', '/finance', 'Layout', NULL, 0, 400);
+INSERT INTO `sys_menu` VALUES (41, 40, '报销管理', '/finance/reimbursement', 'finance/reimbursement/index', 'finance:reimbursement:list', 1, 401);
+INSERT INTO `sys_menu` VALUES (42, 41, '新增报销', NULL, NULL, 'finance:reimbursement:add', 2, 0);
+INSERT INTO `sys_menu` VALUES (43, 41, '审批报销', NULL, NULL, 'finance:reimbursement:approve', 2, 0);
 
 -- ----------------------------
 -- Table structure for sys_role
@@ -191,17 +223,19 @@ CREATE TABLE `sys_menu`  (
 DROP TABLE IF EXISTS `sys_role`;
 CREATE TABLE `sys_role`  (
   `id` bigint NOT NULL AUTO_INCREMENT COMMENT '主键ID',
-  `role_code` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '角色编码 (如: ROLE_ADMIN)',
-  `role_name` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '角色名称',
-  `description` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '描述',
+  `role_code` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT '角色编码 (如: ROLE_ADMIN)',
+  `role_name` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT '角色名称',
+  `description` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '描述',
   `create_time` datetime NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`) USING BTREE,
   UNIQUE INDEX `uk_role_code`(`role_code` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '系统角色表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '系统角色表' ROW_FORMAT = Dynamic;
 
 -- ----------------------------
 -- Records of sys_role
 -- ----------------------------
+INSERT INTO `sys_role` VALUES (1, 'ROLE_ADMIN', '系统管理员', '拥有系统所有权限', '2026-02-08 21:30:00');
+INSERT INTO `sys_role` VALUES (2, 'ROLE_USER', '普通用户', '拥有基本业务权限', '2026-02-08 21:30:00');
 
 -- ----------------------------
 -- Table structure for sys_role_menu
@@ -212,11 +246,23 @@ CREATE TABLE `sys_role_menu`  (
   `role_id` bigint NOT NULL,
   `menu_id` bigint NOT NULL,
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '角色菜单关联表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '角色菜单关联表' ROW_FORMAT = Dynamic;
 
 -- ----------------------------
 -- Records of sys_role_menu
 -- ----------------------------
+-- 管理员角色拥有所有权限
+INSERT INTO `sys_role_menu` SELECT NULL, 1, id FROM `sys_menu`;
+
+-- 普通用户角色只有业务权限(CRM、HR、财务的查看权限)
+INSERT INTO `sys_role_menu` VALUES (NULL, 2, 21);  -- 客户列表
+INSERT INTO `sys_role_menu` VALUES (NULL, 2, 22);  -- 新增客户
+INSERT INTO `sys_role_menu` VALUES (NULL, 2, 31);  -- 考勤管理
+INSERT INTO `sys_role_menu` VALUES (NULL, 2, 32);  -- 打卡
+INSERT INTO `sys_role_menu` VALUES (NULL, 2, 33);  -- 请假管理
+INSERT INTO `sys_role_menu` VALUES (NULL, 2, 34);  -- 新增请假
+INSERT INTO `sys_role_menu` VALUES (NULL, 2, 41);  -- 报销管理
+INSERT INTO `sys_role_menu` VALUES (NULL, 2, 42);  -- 新增报销
 
 -- ----------------------------
 -- Table structure for sys_user
@@ -224,17 +270,17 @@ CREATE TABLE `sys_role_menu`  (
 DROP TABLE IF EXISTS `sys_user`;
 CREATE TABLE `sys_user`  (
   `id` bigint NOT NULL AUTO_INCREMENT COMMENT '主键ID',
-  `username` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '用户名',
-  `password` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '加密密码',
-  `real_name` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '真实姓名',
-  `avatar` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '头像URL',
+  `username` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT '用户名',
+  `password` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT '加密密码',
+  `real_name` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '真实姓名',
+  `avatar` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT '头像URL',
   `status` tinyint NULL DEFAULT 1 COMMENT '状态 (1:正常, 0:禁用)',
   `deleted` tinyint NULL DEFAULT 0 COMMENT '逻辑删除 (1:已删除, 0:正常)',
   `create_time` datetime NULL DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
   `update_time` datetime NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '更新时间',
   PRIMARY KEY (`id`) USING BTREE,
   UNIQUE INDEX `uk_username`(`username` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 5 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '系统用户表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 5 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '系统用户表' ROW_FORMAT = Dynamic;
 
 -- ----------------------------
 -- Records of sys_user
@@ -254,10 +300,12 @@ CREATE TABLE `sys_user_role`  (
   `role_id` bigint NOT NULL COMMENT '角色ID',
   PRIMARY KEY (`id`) USING BTREE,
   UNIQUE INDEX `uk_user_role`(`user_id` ASC, `role_id` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '用户角色关联表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '用户角色关联表' ROW_FORMAT = Dynamic;
 
 -- ----------------------------
 -- Records of sys_user_role
 -- ----------------------------
+INSERT INTO `sys_user_role` VALUES (1, 1, 1);  -- admin用户 -> 系统管理员角色
+INSERT INTO `sys_user_role` VALUES (2, 4, 2);  -- 张三用户 -> 普通用户角色
 
 SET FOREIGN_KEY_CHECKS = 1;

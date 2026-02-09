@@ -1,0 +1,63 @@
+"filename", "language", "MS SQL", "XML", "Java", "Java Properties", "comment", "blank", "total"
+"d:\biancheng\caiwu-erp\erp-lite-backend\pom.xml", "XML", 0, 16, 0, 0, 0, 1, 17
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\annotation\BusinessType.java", "Java", 0, 0, 13, 0, 0, 2, 15
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\annotation\Log.java", "Java", 0, 0, 27, 0, 0, 7, 34
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\exception\BusinessException.java", "Java", 0, 0, 22, 0, 0, 6, 28
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\exception\ErrorCode.java", "Java", 0, 0, 5, 0, 0, 3, 8
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\exception\GlobalExceptionHandler.java", "Java", 0, 0, 14, 0, 0, 2, 16
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\exception\SystemErrorCode.java", "Java", 0, 0, 18, 0, 0, 4, 22
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\result\Result.java", "Java", 0, 0, 4, 0, 0, 0, 4
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\controller\AuthController.java", "Java", 0, 0, 50, 0, 7, 12, 69
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\controller\SysUserController.java", "Java", 0, 0, 13, 0, 1, 1, 15
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\converter\SysUserConverter.java", "Java", 0, 0, 19, 0, 0, 7, 26
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\dto\RegisterDto.java", "Java", 0, 0, 19, 0, 0, 7, 26
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\dto\ResetPasswordDto.java", "Java", 0, 0, 16, 0, 0, 6, 22
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\dto\SysUserDTO.java", "Java", 0, 0, 14, 0, 0, 10, 24
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\entity\SysOperLog.java", "Java", 0, 0, 26, 0, 0, 19, 45
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\mapper\SysMenuMapper.java", "Java", 0, 0, 2, 0, 0, 0, 2
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\mapper\SysOperLogMapper.java", "Java", 0, 0, 5, 0, 0, 3, 8
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\mapper\SysRoleMapper.java", "Java", 0, 0, 2, 0, 0, 0, 2
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\mapper\SysUserMapper.java", "Java", 0, 0, 21, 0, 0, 3, 24
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\mapper\SysUserRoleMapper.java", "Java", 0, 0, 2, 0, 0, 0, 2
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\service\SysOperLogService.java", "Java", 0, 0, 5, 0, 0, 3, 8
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\service\SysUserService.java", "Java", 0, 0, 10, 0, 0, 3, 13
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\service\impl\SysOperLogServiceImpl.java", "Java", 0, 0, 9, 0, 0, 3, 12
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\service\impl\SysUserServiceImpl.java", "Java", 0, 0, 10, 0, 0, 3, 13
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\vo\SysUserVO.java", "Java", 0, 0, 14, 0, 0, 10, 24
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\security\UserDetailsServiceImpl.java", "Java", 0, 0, 13, 0, 4, 5, 22
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\resources\erp_lite.sql", "MS SQL", 38, 0, 0, 0, 6, 4, 48
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\resources\erp_lite_2.sql", "MS SQL", 232, 0, 0, 0, 66, 28, 326
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\main\resources\mapper\system\SysMenuMapper.xml", "XML", 0, 18, 0, 0, 0, 2, 20
+"d:\biancheng\caiwu-erp\erp-lite-backend\src\test\java\com\example\erplite\ConnectionProbe.class", "Java", 0, 0, 23, 0, 0, 0, 23
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\annotation\BusinessType.class", "Java", 0, 0, 21, 0, 0, 0, 21
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\annotation\Log.class", "Java", 0, 0, 4, 0, 0, 0, 4
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\exception\BusinessException.class", "Java", 0, 0, 10, 0, 0, 0, 10
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\exception\ErrorCode.class", "Java", 0, 0, 3, 0, 0, 1, 4
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\exception\GlobalExceptionHandler.class", "Java", 0, 0, 7, 0, 0, 0, 7
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\exception\SystemErrorCode.class", "Java", 0, 0, 23, 0, 0, 0, 23
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\common\result\Result.class", "Java", 0, 0, 10, 0, 0, 0, 10
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\controller\AuthController.class", "Java", 0, 0, 21, 0, 0, 0, 21
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\controller\SysUserController.class", "Java", 0, 0, 3, 0, 0, 0, 3
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\converter\SysUserConverter.class", "Java", 0, 0, 6, 0, 0, 0, 6
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\converter\SysUserConverterImpl.class", "Java", 0, 0, 43, 0, 0, 0, 43
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\dto\RegisterDto.class", "Java", 0, 0, 21, 0, 0, 0, 21
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\dto\ResetPasswordDto.class", "Java", 0, 0, 18, 0, 0, 0, 18
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\dto\SysUserDTO.class", "Java", 0, 0, 36, 0, 0, 0, 36
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\entity\SysOperLog.class", "Java", 0, 0, 100, 0, 0, 0, 100
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\mapper\SysMenuMapper.class", "Java", 0, 0, 2, 0, 0, -1, 1
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\mapper\SysOperLogMapper.class", "Java", 0, 0, 2, 0, 0, 1, 3
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\mapper\SysRoleMapper.class", "Java", 0, 0, 2, 0, 0, -1, 1
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\mapper\SysUserMapper.class", "Java", 0, 0, 7, 0, 0, -1, 6
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\mapper\SysUserRoleMapper.class", "Java", 0, 0, 2, 0, 0, -1, 1
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\service\SysOperLogService.class", "Java", 0, 0, 2, 0, 0, 1, 3
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\service\SysUserService.class", "Java", 0, 0, 1, 0, 0, 0, 1
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\service\impl\SysOperLogServiceImpl.class", "Java", 0, 0, 6, 0, 0, 0, 6
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\service\impl\SysUserServiceImpl.class", "Java", 0, 0, 1, 0, 0, 0, 1
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\modules\system\vo\SysUserVO.class", "Java", 0, 0, 48, 0, 0, 0, 48
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\com\example\erplite\security\UserDetailsServiceImpl.class", "Java", 0, 0, 5, 0, 0, 0, 5
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\erp_lite.sql", "MS SQL", 38, 0, 0, 0, 6, 4, 48
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\erp_lite_2.sql", "MS SQL", 232, 0, 0, 0, 66, 28, 326
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\classes\mapper\system\SysMenuMapper.xml", "XML", 0, 18, 0, 0, 0, 2, 20
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\generated-sources\annotations\com\example\erplite\modules\system\converter\SysUserConverterImpl.java", "Java", 0, 0, 66, 0, 0, 16, 82
+"d:\biancheng\caiwu-erp\erp-lite-backend\target\maven-archiver\pom.properties", "Java Properties", 0, 0, 0, -3, 0, -1, -4
+"Total", "-", 540, 52, 846, -3, 156, 202, 1793

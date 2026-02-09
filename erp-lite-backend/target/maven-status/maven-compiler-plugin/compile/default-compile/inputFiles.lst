@@ -59,7 +59,9 @@ D:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\module
 D:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\security\SecurityConfig.java
 D:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\common\result\Result.java
 D:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\entity\SysMenu.java
+D:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\dto\RegisterDto.java
 D:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\crm\mapper\CustomerMapper.java
+D:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\dto\ResetPasswordDto.java
 D:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\system\mapper\SysOperLogMapper.java
 D:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\modules\crm\entity\FollowUp.java
 D:\biancheng\caiwu-erp\erp-lite-backend\src\main\java\com\example\erplite\security\JwtAuthenticationEntryPoint.java

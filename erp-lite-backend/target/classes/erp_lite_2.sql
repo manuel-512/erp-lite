@@ -11,7 +11,7 @@
  Target Server Version : 80044 (8.0.44)
  File Encoding         : 65001
 
- Date: 08/02/2026 20:05:32
+ Date: 08/02/2026 22:06:25
 */
 
 SET NAMES utf8mb4;
@@ -35,7 +35,7 @@ CREATE TABLE `crm_customer`  (
   `deleted` tinyint NULL DEFAULT 0,
   PRIMARY KEY (`id`) USING BTREE,
   INDEX `idx_owner_id`(`owner_id` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '客户信息表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '客户信息表' ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
 -- Records of crm_customer
@@ -58,7 +58,7 @@ CREATE TABLE `crm_follow_up`  (
   `create_time` datetime NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`) USING BTREE,
   INDEX `idx_customer_id`(`customer_id` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 2 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '客户跟进记录表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 2 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '客户跟进记录表' ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
 -- Records of crm_follow_up
@@ -81,7 +81,7 @@ CREATE TABLE `fin_reimbursement`  (
   `update_time` datetime NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   `deleted` tinyint NULL DEFAULT 0,
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 4 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '报销单表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 4 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '报销单表' ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
 -- Records of fin_reimbursement
@@ -103,7 +103,7 @@ CREATE TABLE `fin_reimbursement_item`  (
   `invoice_date` date NULL DEFAULT NULL COMMENT '发票日期',
   PRIMARY KEY (`id`) USING BTREE,
   INDEX `idx_reimbursement_id`(`reimbursement_id` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 7 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '报销明细表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 7 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '报销明细表' ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
 -- Records of fin_reimbursement_item
@@ -131,7 +131,7 @@ CREATE TABLE `hr_attendance_record`  (
   `update_time` datetime NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`) USING BTREE,
   INDEX `idx_user_date`(`user_id` ASC, `date` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '考勤记录表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '考勤记录表' ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
 -- Records of hr_attendance_record
@@ -157,7 +157,7 @@ CREATE TABLE `hr_leave_application`  (
   `update_time` datetime NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`) USING BTREE,
   INDEX `idx_user_id`(`user_id` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '请假申请表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '请假申请表' ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
 -- Records of hr_leave_application
@@ -179,38 +179,36 @@ CREATE TABLE `sys_menu`  (
   `type` tinyint NOT NULL COMMENT '类型 (0:目录, 1:菜单, 2:按钮)',
   `sort_order` int NULL DEFAULT 0 COMMENT '排序',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '菜单权限表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 44 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '菜单权限表' ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
 -- Records of sys_menu
 -- ----------------------------
-
--- ----------------------------
--- Table structure for sys_oper_log
--- ----------------------------
-DROP TABLE IF EXISTS `sys_oper_log`;
-CREATE TABLE `sys_oper_log`  (
-  `id` bigint NOT NULL AUTO_INCREMENT,
-  `title` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT '' COMMENT 'Module Title',
-  `business_type` int NULL DEFAULT 0 COMMENT 'Business Type (0=Other, 1=Insert, 2=Update, 3=Delete, ...)',
-  `method` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT '' COMMENT 'Method Name',
-  `request_method` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT '' COMMENT 'Request Method',
-  `operator_type` int NULL DEFAULT 0 COMMENT 'Operator Type (0=Other, 1=Backend, 2=Mobile)',
-  `oper_name` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT '' COMMENT 'Operator Name',
-  `oper_url` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT '' COMMENT 'Request URL',
-  `oper_ip` varchar(128) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT '' COMMENT 'Operator IP',
-  `oper_param` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL COMMENT 'Request Params',
-  `json_result` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL COMMENT 'Response Result',
-  `status` int NULL DEFAULT 0 COMMENT 'Status (0=Normal, 1=Abnormal)',
-  `error_msg` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL COMMENT 'Error Message',
-  `oper_time` datetime NULL DEFAULT NULL COMMENT 'Operation Time',
-  `cost_time` bigint NULL DEFAULT 0 COMMENT 'Cost Time (ms)',
-  PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = 'Operation Log' ROW_FORMAT = Dynamic;
-
--- ----------------------------
--- Records of sys_oper_log
--- ----------------------------
+INSERT INTO `sys_menu` VALUES (1, 0, '系统管理', '/system', 'Layout', NULL, 0, 100);
+INSERT INTO `sys_menu` VALUES (2, 1, '用户管理', '/system/users', 'system/users/index', 'system:user:list', 1, 101);
+INSERT INTO `sys_menu` VALUES (3, 2, '新增用户', NULL, NULL, 'system:user:add', 2, 0);
+INSERT INTO `sys_menu` VALUES (4, 2, '编辑用户', NULL, NULL, 'system:user:edit', 2, 0);
+INSERT INTO `sys_menu` VALUES (5, 2, '删除用户', NULL, NULL, 'system:user:delete', 2, 0);
+INSERT INTO `sys_menu` VALUES (6, 1, '角色管理', '/system/roles', 'system/roles/index', 'system:role:list', 1, 102);
+INSERT INTO `sys_menu` VALUES (7, 6, '新增角色', NULL, NULL, 'system:role:add', 2, 0);
+INSERT INTO `sys_menu` VALUES (8, 6, '编辑角色', NULL, NULL, 'system:role:edit', 2, 0);
+INSERT INTO `sys_menu` VALUES (9, 6, '删除角色', NULL, NULL, 'system:role:delete', 2, 0);
+INSERT INTO `sys_menu` VALUES (10, 6, '分配权限', NULL, NULL, 'system:role:assign', 2, 0);
+INSERT INTO `sys_menu` VALUES (20, 0, '客户管理', '/crm', 'Layout', NULL, 0, 200);
+INSERT INTO `sys_menu` VALUES (21, 20, '客户列表', '/crm/customers', 'crm/customers/index', 'crm:customer:list', 1, 201);
+INSERT INTO `sys_menu` VALUES (22, 21, '新增客户', NULL, NULL, 'crm:customer:add', 2, 0);
+INSERT INTO `sys_menu` VALUES (23, 21, '编辑客户', NULL, NULL, 'crm:customer:edit', 2, 0);
+INSERT INTO `sys_menu` VALUES (24, 21, '删除客户', NULL, NULL, 'crm:customer:delete', 2, 0);
+INSERT INTO `sys_menu` VALUES (30, 0, '人事管理', '/hr', 'Layout', NULL, 0, 300);
+INSERT INTO `sys_menu` VALUES (31, 30, '考勤管理', '/hr/attendance', 'hr/attendance/index', 'hr:attendance:list', 1, 301);
+INSERT INTO `sys_menu` VALUES (32, 31, '打卡', NULL, NULL, 'hr:attendance:clock', 2, 0);
+INSERT INTO `sys_menu` VALUES (33, 30, '请假管理', '/hr/leave', 'hr/leave/index', 'hr:leave:list', 1, 302);
+INSERT INTO `sys_menu` VALUES (34, 33, '新增请假', NULL, NULL, 'hr:leave:add', 2, 0);
+INSERT INTO `sys_menu` VALUES (35, 33, '审批请假', NULL, NULL, 'hr:leave:approve', 2, 0);
+INSERT INTO `sys_menu` VALUES (40, 0, '财务管理', '/finance', 'Layout', NULL, 0, 400);
+INSERT INTO `sys_menu` VALUES (41, 40, '报销管理', '/finance/reimbursement', 'finance/reimbursement/index', 'finance:reimbursement:list', 1, 401);
+INSERT INTO `sys_menu` VALUES (42, 41, '新增报销', NULL, NULL, 'finance:reimbursement:add', 2, 0);
+INSERT INTO `sys_menu` VALUES (43, 41, '审批报销', NULL, NULL, 'finance:reimbursement:approve', 2, 0);
 
 -- ----------------------------
 -- Table structure for sys_role
@@ -224,11 +222,13 @@ CREATE TABLE `sys_role`  (
   `create_time` datetime NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`) USING BTREE,
   UNIQUE INDEX `uk_role_code`(`role_code` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '系统角色表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '系统角色表' ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
 -- Records of sys_role
 -- ----------------------------
+INSERT INTO `sys_role` VALUES (1, 'ROLE_ADMIN', '系统管理员', '拥有系统所有权限', '2026-02-08 21:30:00');
+INSERT INTO `sys_role` VALUES (2, 'ROLE_USER', '普通用户', '拥有基本业务权限', '2026-02-08 21:30:00');
 
 -- ----------------------------
 -- Table structure for sys_role_menu
@@ -239,11 +239,44 @@ CREATE TABLE `sys_role_menu`  (
   `role_id` bigint NOT NULL,
   `menu_id` bigint NOT NULL,
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '角色菜单关联表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 40 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '角色菜单关联表' ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
 -- Records of sys_role_menu
 -- ----------------------------
+INSERT INTO `sys_role_menu` VALUES (1, 1, 1);
+INSERT INTO `sys_role_menu` VALUES (2, 1, 2);
+INSERT INTO `sys_role_menu` VALUES (3, 1, 3);
+INSERT INTO `sys_role_menu` VALUES (4, 1, 4);
+INSERT INTO `sys_role_menu` VALUES (5, 1, 5);
+INSERT INTO `sys_role_menu` VALUES (6, 1, 6);
+INSERT INTO `sys_role_menu` VALUES (7, 1, 7);
+INSERT INTO `sys_role_menu` VALUES (8, 1, 8);
+INSERT INTO `sys_role_menu` VALUES (9, 1, 9);
+INSERT INTO `sys_role_menu` VALUES (10, 1, 10);
+INSERT INTO `sys_role_menu` VALUES (11, 1, 20);
+INSERT INTO `sys_role_menu` VALUES (12, 1, 21);
+INSERT INTO `sys_role_menu` VALUES (13, 1, 22);
+INSERT INTO `sys_role_menu` VALUES (14, 1, 23);
+INSERT INTO `sys_role_menu` VALUES (15, 1, 24);
+INSERT INTO `sys_role_menu` VALUES (16, 1, 30);
+INSERT INTO `sys_role_menu` VALUES (17, 1, 31);
+INSERT INTO `sys_role_menu` VALUES (18, 1, 32);
+INSERT INTO `sys_role_menu` VALUES (19, 1, 33);
+INSERT INTO `sys_role_menu` VALUES (20, 1, 34);
+INSERT INTO `sys_role_menu` VALUES (21, 1, 35);
+INSERT INTO `sys_role_menu` VALUES (22, 1, 40);
+INSERT INTO `sys_role_menu` VALUES (23, 1, 41);
+INSERT INTO `sys_role_menu` VALUES (24, 1, 42);
+INSERT INTO `sys_role_menu` VALUES (25, 1, 43);
+INSERT INTO `sys_role_menu` VALUES (32, 2, 21);
+INSERT INTO `sys_role_menu` VALUES (33, 2, 22);
+INSERT INTO `sys_role_menu` VALUES (34, 2, 31);
+INSERT INTO `sys_role_menu` VALUES (35, 2, 32);
+INSERT INTO `sys_role_menu` VALUES (36, 2, 33);
+INSERT INTO `sys_role_menu` VALUES (37, 2, 34);
+INSERT INTO `sys_role_menu` VALUES (38, 2, 41);
+INSERT INTO `sys_role_menu` VALUES (39, 2, 42);
 
 -- ----------------------------
 -- Table structure for sys_user
@@ -259,19 +292,17 @@ CREATE TABLE `sys_user`  (
   `deleted` tinyint NULL DEFAULT 0 COMMENT '逻辑删除 (1:已删除, 0:正常)',
   `create_time` datetime NULL DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
   `update_time` datetime NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '更新时间',
-  `phone` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT 'Phone Number (Encrypted)',
-  `id_card` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT NULL COMMENT 'ID Card (Encrypted)',
   PRIMARY KEY (`id`) USING BTREE,
   UNIQUE INDEX `uk_username`(`username` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 5 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '系统用户表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 5 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '系统用户表' ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
 -- Records of sys_user
 -- ----------------------------
-INSERT INTO `sys_user` VALUES (1, 'admin', '{noop}123456', 'Administrator', NULL, 1, 0, '2026-02-04 01:49:38', '2026-02-04 01:49:38', NULL, NULL);
-INSERT INTO `sys_user` VALUES (2, 'manual', '{bcrypt}$2a$10$85bE5Uno/S2DZ1kQHv30v.4xW2nD6boLMDN/9XE.6VDbwU.GNfhQy', '唐海想', NULL, 1, 1, NULL, '2026-02-07 14:13:47', NULL, NULL);
-INSERT INTO `sys_user` VALUES (3, '123', '{bcrypt}$2a$10$NSvAOn1750GL.63hMOxqFeBVp3fPn6RLQW.wxPrDFH.fuM93K9Urm', '123', NULL, 1, 1, NULL, '2026-02-07 14:13:48', NULL, NULL);
-INSERT INTO `sys_user` VALUES (4, '张三', '{bcrypt}$2a$10$lhCJLuSr5XtCe0n1khbf8ehSVr1O4.m9YXcCvcHdy8EDZS0JFFwBW', '张三', NULL, 1, 0, '2026-02-07 14:13:57', '2026-02-07 14:13:57', NULL, NULL);
+INSERT INTO `sys_user` VALUES (1, 'admin', '{noop}123456', 'Administrator', NULL, 1, 0, '2026-02-04 01:49:38', '2026-02-04 01:49:38');
+INSERT INTO `sys_user` VALUES (2, 'manual', '{bcrypt}$2a$10$85bE5Uno/S2DZ1kQHv30v.4xW2nD6boLMDN/9XE.6VDbwU.GNfhQy', '唐海想', NULL, 1, 1, NULL, '2026-02-07 14:13:47');
+INSERT INTO `sys_user` VALUES (3, '123', '{bcrypt}$2a$10$NSvAOn1750GL.63hMOxqFeBVp3fPn6RLQW.wxPrDFH.fuM93K9Urm', '123', NULL, 1, 1, NULL, '2026-02-07 14:13:48');
+INSERT INTO `sys_user` VALUES (4, '张三', '{noop}123456', '张三', NULL, 1, 0, '2026-02-07 14:13:57', '2026-02-08 21:56:48');
 
 -- ----------------------------
 -- Table structure for sys_user_role
@@ -283,10 +314,12 @@ CREATE TABLE `sys_user_role`  (
   `role_id` bigint NOT NULL COMMENT '角色ID',
   PRIMARY KEY (`id`) USING BTREE,
   UNIQUE INDEX `uk_user_role`(`user_id` ASC, `role_id` ASC) USING BTREE
-) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '用户角色关联表' ROW_FORMAT = Dynamic;
+) ENGINE = InnoDB AUTO_INCREMENT = 3 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '用户角色关联表' ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
 -- Records of sys_user_role
 -- ----------------------------
+INSERT INTO `sys_user_role` VALUES (1, 1, 1);
+INSERT INTO `sys_user_role` VALUES (2, 4, 2);
 
 SET FOREIGN_KEY_CHECKS = 1;
